@@ -1085,8 +1085,7 @@ body[data-theme="light"]::-webkit-scrollbar-track {
         themeLockUntil = now + (level >= 2 ? 600 : 350);
       
         const body = document.body;
-        body.classList.add('theme-switching');
-        // if (level >= 1) body.classList.add('theme-switching');
+        if (level >= 1) body.classList.add('theme-switching');
         currentTheme = next;
         body.dataset.theme = currentTheme;
       
